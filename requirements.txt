@@ -3,3 +3,7 @@
 # Dev tools
 pytest==9.2.0
 ruff==0.17.6
+
+# Phase 2: MCP server. Stay on 1.x: langchain-mcp-adapters needs mcp<2,
+# and mcp 2.x renamed FastMCP to MCPServer.
+mcp==1.30.0
