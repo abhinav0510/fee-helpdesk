@@ -1,0 +1,28 @@
+# Secrets: never commit. Copy .env.example to .env instead.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Generated data (rebuilt by db/seed.py and rag/ingest.py)
+db/college.db
+rag/chroma_db/
+
+# DeepEval local output
+.deepeval/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
