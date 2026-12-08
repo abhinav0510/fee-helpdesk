@@ -1,0 +1,5 @@
+# Pinned versions. Each phase adds the libraries it uses.
+
+# Dev tools
+pytest==9.2.0
+ruff==0.17.6
